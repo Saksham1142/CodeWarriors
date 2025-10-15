@@ -1,0 +1,1 @@
+export { PopularRentalDealsSection } from "./PopularRentalDealsSection";
